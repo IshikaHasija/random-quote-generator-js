@@ -29,7 +29,7 @@ A simple JavaScript project that fetches random quotes from an API and displays 
 https://dummyjson.com/quotes/random
 
 ## 🌐 Live Demo
-Add your live link here after deployment.
+https://ishikahasija.github.io/random-quote-generator-js/
 
 ## 📸 Preview
 Simple UI that displays random quotes and allows copying them instantly.
